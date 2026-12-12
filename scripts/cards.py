@@ -6,6 +6,8 @@ import base64, html, json, os, re, sys, textwrap
 from urllib.parse import urlparse, urljoin
 from playwright.sync_api import sync_playwright
 
+import utils.transport
+import utils.session
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "assets", "cards")
 SITES = json.load(open(os.environ.get("SITES_FILE", os.path.join(HERE, "sites.json"))))
