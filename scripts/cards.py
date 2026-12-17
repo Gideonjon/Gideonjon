@@ -2,6 +2,7 @@
 The card shows the site's icon, name and domain, a loading bar, then the screenshot fading in.
 Run: python scripts/cards.py   (needs: pip install playwright && playwright install chromium)
 Set CHROME_PATH to use an existing Chrome instead of Playwright's."""
+import utils.clients
 import utils.http_session
 import base64, html, json, os, re, sys, textwrap
 from urllib.parse import urlparse, urljoin
